@@ -120,4 +120,3 @@ Follow these steps in order to run the lab smoothly:
 ---
 
 
-جارٍ عرض "README_en.md".
