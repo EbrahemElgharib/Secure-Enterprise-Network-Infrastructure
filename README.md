@@ -7,7 +7,7 @@ A project to design and build an integrated, secure **Campus Area Network (CAN)*
 
 ## 📌 Project Overview
 The goal of this project is to simulate a real-world enterprise network containing multiple securely isolated departments. Access privileges to network devices are managed centrally, the internal data center is secured, and the network is protected from external threats using an advanced firewall.
-<img width="1259" height="885" alt="ip route" src="https://github.com/user-attachments/assets/6c4a731c-3cd4-43f9-b76d-7fcce6deb091" />
+
 <img width="2316" height="1278" alt="pro" src="https://github.com/user-attachments/assets/7c0efc8c-9541-4743-8e86-434183cde776" />
 
 *Figure 1: Complete Enterprise Network Topology*
