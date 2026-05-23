@@ -7,8 +7,9 @@ A project to design and build an integrated, secure **Campus Area Network (CAN)*
 
 ## 📌 Project Overview
 The goal of this project is to simulate a real-world enterprise network containing multiple securely isolated departments. Access privileges to network devices are managed centrally, the internal data center is secured, and the network is protected from external threats using an advanced firewall.
+<img width="1259" height="885" alt="ip route" src="https://github.com/user-attachments/assets/6c4a731c-3cd4-43f9-b76d-7fcce6deb091" />
+<img width="2316" height="1278" alt="pro" src="https://github.com/user-attachments/assets/7c0efc8c-9541-4743-8e86-434183cde776" />
 
-![Topology Overview](pro.jpg)
 *Figure 1: Complete Enterprise Network Topology*
 
 ---
@@ -27,20 +28,23 @@ The goal of this project is to simulate a real-world enterprise network containi
 * **Inter-VLAN Routing:** Enabling routing between different VLANs to allow organized communication between departments.
 * **RIPv2 with MD5 Authentication:** Using the dynamic routing protocol RIP version 2 to route data between core routers, with **MD5** encryption enabled to prevent the injection of fake routes into the network.
 
-![Routing Table](ip_route.JPG)
+<img width="1259" height="885" alt="ip route" src="https://github.com/user-attachments/assets/e6e9e8fb-da3f-48f1-bb01-717db0df7668" />
+
 *Figure 2: RIPv2 Routing Table Output*
 
 ### 3. Centralized AAA & Identity Management
 * **Active Directory (AD DS):** Building a centralized domain under the name `dtu.local` to manage users and permissions.
 * **NPS (Network Policy Server) - RADIUS:** Linking Cisco devices (routers and switches) to the central server via the **RADIUS** protocol (AAA system). Engineers can only log in to manage devices using their specific accounts registered in the Active Directory, with a local fallback account available.
 
-![AAA Authentication](AAA.JPG)
+<img width="1332" height="826" alt="AAA" src="https://github.com/user-attachments/assets/a07782dc-4315-4c00-a885-fb2e83d3c1b3" />
+
 *Figure 3: AAA Authentication Testing*
 
 ### 4. DHCP Configuration
 * **Dynamic Host Configuration Protocol:** Configuring routers to act as DHCP servers, automatically assigning IP addresses to end-user devices (VPCS) in their respective VLANs.
 
-![DHCP IP Assignment](IP_dhcp.JPG)
+<img width="1193" height="874" alt="IP dhcp" src="https://github.com/user-attachments/assets/a1216375-59cf-470c-a89c-03e94b7c020f" />
+
 *Figure 4: Successful IP Assignment via DHCP*
 
 ### 5. Perimeter & Access Control
@@ -50,7 +54,8 @@ The goal of this project is to simulate a real-world enterprise network containi
   * Allowing RADIUS, DNS, and Active Directory services to pass through to ensure network continuity.
 * **FortiGate Firewall:** An advanced firewall at the network edge connected to the internet (ISP) to apply advanced security policies (Web Filtering, Application Control, Antivirus).
 
-![FortiGate Internet Ping](fire_wall.png)
+<img width="811" height="326" alt="fire wall" src="https://github.com/user-attachments/assets/5021f225-c68e-4849-a0cd-1ac98cbd085c" />
+
 *Figure 5: Internet Connectivity Test through FortiGate Firewall*
 
 ### 6. Traffic Monitoring
@@ -114,9 +119,5 @@ Follow these steps in order to run the lab smoothly:
 
 ---
 
-## 📄 Recommended Documentation Layout
-If you are presenting this project as part of your graduation or professional portfolio, it is recommended to include this file alongside:
-1. The real running configuration files for each router and switch.
-2. Additional screenshots from the NPS, Active Directory, and FortiGate Dashboard demonstrating successful connections and policy applications.
-README_en.md
+
 جارٍ عرض "README_en.md".
