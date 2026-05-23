@@ -100,7 +100,8 @@ Follow these steps in order to run the lab smoothly:
 1. **Routing and Ping Test:**
    From any PC (VPCS) in the network, ping the central server: `ping 192.168.10.162`. It should yield 100% success.
 
-![Internal Ping Test](ping.JPG)
+<img width="1061" height="822" alt="ping" src="https://github.com/user-attachments/assets/8b0d96f0-e5a6-4f16-931b-b26b7a606c64" />
+
 *Figure 6: Successful Internal Ping Test*
 
 2. **AAA System Test (RADIUS):**
